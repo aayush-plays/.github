@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest a feature, a level or a new game
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and why?
+    validations:
+      required: true
