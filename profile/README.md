@@ -10,7 +10,7 @@ Open source games you can play in the browser or on Android, built by anyone who
 
 | Game | Play | Android |
 |---|---|---|
-| [Pic Pop](https://github.com/opengamehub/pic-pop): rebuild the pictures and pop them all | [Browser](https://opengamehub.github.io/pic-pop/) | [APK](https://github.com/opengamehub/pic-pop/releases/latest) |
+| [Pic Pop](https://github.com/opengamehub/pic-pop): rebuild the pictures and pop them all | [Browser](https://opengamehub.github.io/pic-pop/)<br><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Fopengamehub%2Fpic-pop&query=%24.value&label=plays&color=8b5cf6" alt="Browser plays"> | [APK](https://github.com/opengamehub/pic-pop/releases/latest)<br><img src="https://img.shields.io/github/downloads/opengamehub/pic-pop/total?label=downloads&color=2ea44f" alt="APK downloads"> |
 
 ## Contribute
 
