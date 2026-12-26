@@ -21,3 +21,7 @@ Open source games you can play in the browser or on Android, built by anyone who
 ## Contribute
 
 Fix a bug, add a level or suggest a new game. Start with the [contributing guide](https://github.com/opengamehub/.github/blob/main/CONTRIBUTING.md).
+
+## Support
+
+The games are free, with no ads. If you enjoy them, [buy Aayush, who runs OpenGameHub, a chiya on Patreon](https://www.patreon.com/cw/AayushKalikote) 🍵 (that's Nepali milk tea).
